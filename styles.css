@@ -1,0 +1,59 @@
+/* Culture Tizz — pages légales. Sobre, lisible, une seule couleur d'accent. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root{
+  --bg:#FBFBF9; --ink:#16161D; --muted:#6B6B76; --accent:#FF3B5C; --accent-ink:#C9123A;
+  --line:#E7E7E0; --card:#FFFFFF; --max:720px;
+  --display:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --body:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+
+.topbar{position:sticky;top:0;z-index:10;background:rgba(251,251,249,.88);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:var(--max);margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wordmark{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.01em;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.wordmark .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+.topbar nav a{font-family:var(--display);font-weight:500;font-size:14px;color:var(--muted);text-decoration:none}
+.topbar nav a:hover{color:var(--accent-ink)}
+
+main{max-width:var(--max);margin:0 auto;padding:56px 22px 40px}
+.eyebrow{font-family:var(--display);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 12px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,6vw,42px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px}
+.meta{font-family:var(--display);font-size:14px;color:var(--muted);margin:0 0 40px}
+h2{font-family:var(--display);font-weight:600;font-size:22px;letter-spacing:-.01em;margin:44px 0 10px;padding-top:8px;display:flex;gap:12px;align-items:baseline}
+h2 .num{font-size:14px;color:var(--accent);font-weight:700;min-width:1.6em;font-variant-numeric:tabular-nums}
+h3{font-family:var(--display);font-weight:600;font-size:17px;margin:26px 0 6px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:1.3em}
+li{margin:0 0 7px}
+a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+strong{font-weight:bold}
+
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:16px 18px;margin:24px 0;font-size:16px}
+.note p:last-child{margin-bottom:0}
+
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);margin-top:56px}
+footer .inner{max-width:var(--max);margin:0 auto;padding:32px 22px 48px;font-family:var(--display);font-size:14px;color:var(--muted)}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:16px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent-ink)}
+
+.hero{max-width:var(--max);margin:0 auto;padding:72px 22px 24px}
+.hero h1{font-size:clamp(34px,8vw,56px)}
+.hero p{font-size:19px;color:var(--muted);max-width:48ch}
+.cards{max-width:var(--max);margin:0 auto;padding:8px 22px 56px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cards a{text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;transition:transform .15s ease,border-color .15s ease;display:block}
+.cards a:hover{transform:translateY(-2px);border-color:var(--accent)}
+.cards .k{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:8px;display:block}
+.cards .t{font-family:var(--display);font-weight:600;font-size:18px;display:block;margin-bottom:4px}
+.cards .d{font-size:14.5px;color:var(--muted);line-height:1.4}
+
+a:focus-visible,.cards a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+@media (max-width:620px){body{font-size:17px}.cards{grid-template-columns:1fr}main{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){.cards a{transition:none}}
