@@ -18,7 +18,7 @@
 <main>
   <p class="eyebrow">Confidentialité</p>
   <h1>Politique de confidentialité</h1>
-  <p class="meta">Application Culture Tizz · Version du 28 juillet 2026</p>
+  <p class="meta">Application Culture Tizz · Version du 9 décembre 2026</p>
 
   <p>La présente politique de confidentialité (« Politique ») décrit la manière dont les données à caractère personnel sont, ou ne sont pas, collectées et traitées dans le cadre de l'utilisation de l'application mobile Culture Tizz (« Application »), conformément au Règlement (UE) 2016/679 (« RGPD ») et à la loi n° 78-17 du 6 janvier 1978 modifiée.</p>
 
@@ -30,68 +30,88 @@
   </p>
 
   <h2><span class="num">2.</span> Principe de minimisation et données stockées en local</h2>
-  <p><strong>Culture Tizz a été conçue selon un principe de minimisation des données.</strong> L'éditeur ne dispose d'aucune base de données utilisateur, ni de serveur central stockant les données des joueurs. L'application n'affiche aucune publicité et n'intègre aucun outil de suivi publicitaire ou d'analyse d'audience.</p>
-  <p>Les données suivantes sont saisies et stockées exclusivement en local sur l'appareil de l'utilisateur, sans transmission à l'éditeur :</p>
+  <p><strong>Culture Tizz a été conçue selon un principe de minimisation des données.</strong> L'éditeur ne dispose d'aucun compte utilisateur ni d'aucune base de données nominative conservant les profils ou historiques des joueurs. Aucune inscription n'est requise pour jouer, y compris en mode en ligne.</p>
+  <p>Les données suivantes sont saisies et stockées exclusivement en local sur l'appareil de chaque utilisateur, sans synchronisation ni partage entre téléphones en dehors d'une partie en cours :</p>
   <ul>
-    <li>Pseudonyme(s) saisi(s) par les joueurs ;</li>
-    <li>Préférences de jeu, scores et historiques de parties, le cas échéant ;</li>
-    <li>Statut d'achat de la Version Premium (géré localement par iOS et l'App Store).</li>
+    <li>Pseudonyme(s) saisi(s) sur l'appareil pour faciliter la création de parties ;</li>
+    <li>Préférences de jeu, scores et statistiques locales de parties ;</li>
+    <li>Statut d'achat de la Version Premium (vérifié via l'App Store et RevenueCat).</li>
   </ul>
-  <p>Ces données ne quittent pas l'appareil de l'utilisateur et sont supprimées avec la désinstallation de l'application.</p>
+  <p>Ces données locales sont supprimées lors de la désinstallation de l'application.</p>
 
-  <h2><span class="num">3.</span> Données traitées par les services tiers</h2>
+  <h2><span class="num">3.</span> Données traitées par les services tiers et fonctionnalités réseau</h2>
   <h3>3.1 Apple (App Store et achats intégrés)</h3>
   <p>Lorsque l'utilisateur télécharge l'application ou effectue un achat intégré, Apple Inc. traite des données conformément à sa propre politique de confidentialité. L'éditeur n'a accès qu'à des données agrégées et anonymisées (nombre de téléchargements, revenus, pays). Il n'a accès ni au nom, ni à l'email, ni à l'identifiant Apple de l'utilisateur, sauf si ce dernier choisit de le communiquer dans un email de support.</p>
+
   <h3>3.2 RevenueCat (gestion des abonnements)</h3>
-  <p>Pour gérer les droits d'accès liés aux achats et permettre la restauration des achats, l'application utilise le service RevenueCat, Inc. (États-Unis). RevenueCat traite un identifiant d'achat anonyme et le reçu de transaction transmis par Apple. Aucune donnée d'identification directe (nom, email) ne lui est transmise par l'éditeur. Pour plus d'informations : <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+  <p>Pour gérer les droits d'accès liés aux achats, permettre la restauration des achats et désactiver immédiatement la publicité dès que l'accès Premium est actif, l'application utilise le service RevenueCat, Inc. (États-Unis). RevenueCat traite un identifiant d'achat anonyme et le reçu de transaction transmis par Apple. Aucune donnée d'identification directe (nom, email) ne lui est transmise par l'éditeur. Pour plus d'informations : <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+
   <h3>3.3 Discord (signalements et suggestions, à l'initiative exclusive de l'utilisateur)</h3>
-  <p>L'application propose une fonctionnalité optionnelle permettant à l'utilisateur d'envoyer un signalement de bug ou une suggestion. Lorsqu'il active cette fonctionnalité, le contenu rédigé est transmis via un webhook vers un canal Discord administré par l'éditeur. Sont alors transmis :</p>
+  <p>L'application propose une fonctionnalité optionnelle permettant à l'utilisateur d'envoyer un signalement (bug ou question) ou une suggestion. Lorsqu'il active cette fonctionnalité, le contenu rédigé est transmis via un webhook vers un canal Discord administré par l'éditeur. Sont alors transmis :</p>
   <ul>
-    <li>Le contenu du message rédigé par l'utilisateur ;</li>
-    <li>Des données techniques succinctes (version de l'application, modèle d'appareil et version d'iOS), si l'utilisateur choisit de les inclure.</li>
+    <li>Le contenu du message rédigé par l'utilisateur (et, le cas échéant, l'identifiant de la question signalée) ;</li>
+    <li>Des données techniques succinctes (version de l'application, modèle d'appareil et version d'iOS), lorsque l'utilisateur effectue un signalement technique.</li>
   </ul>
-  <p>Aucune donnée d'identification (pseudonyme, email) n'est transmise automatiquement. L'envoi est strictement à l'initiative de l'utilisateur. Les messages reçus sont conservés dans le canal Discord pendant une durée maximale de douze (12) mois, puis supprimés.</p>
+  <p>Aucune donnée d'identification (nom, email) n'est transmise automatiquement. L'envoi est strictement à l'initiative de l'utilisateur. Les messages reçus sont conservés dans le canal Discord pendant une durée maximale de douze (12) mois, puis supprimés.</p>
+
+  <h3>3.4 Mode en ligne / Multijoueur (Cloudflare Workers — relais de session éphémère)</h3>
+  <p>Lorsqu'un utilisateur crée ou rejoint une partie multijoueur via un code à 4 chiffres sur Internet (Wi-Fi ou 4G/5G), l'application utilise un relais temps réel chiffré (WebSocket TLS <code>wss://</code>) hébergé sur Cloudflare Workers / Durable Objects (Cloudflare, Inc.). Pour synchroniser la partie entre les téléphones participants, transitent uniquement :</p>
+  <ul>
+    <li>Le code de salle à 4 chiffres et le pseudonyme temporaire choisi pour la partie ;</li>
+    <li>Le personnage attribué, les thèmes sélectionnés, les actions de jeu et les réponses de la partie en cours.</li>
+  </ul>
+  <p>Ces données de session sont strictement éphémères : elles ne servent qu'à faire fonctionner la partie en temps réel et sont automatiquement effacées à la fermeture ou expiration de la salle, sans aucun archivage nominatif par l'éditeur. En mode réseau local, les échanges restent cantonnés au réseau Wi-Fi ou partage de connexion local.</p>
+
+  <h3>3.5 Google AdMob (publicités dans la version gratuite uniquement)</h3>
+  <p>Dans la <strong>version gratuite</strong> de l'application, des annonces interstitielles peuvent être affichées entre certaines manches (jamais pendant une question) via le SDK <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). L'application demande exclusivement des <strong>publicités non personnalisées</strong> (sans utilisation de l'identifiant publicitaire Apple IDFA ni suivi inter-applications).</p>
+  <p>Dans ce cadre, Google AdMob peut traiter des données techniques et publicitaires succinctes (adresse IP traitée à des fins de géolocalisation approximative et de prévention de la fraude, modèle d'appareil, version du système, interactions avec l'annonce et signaux techniques <code>SKAdNetwork</code>). L'activation ou la restauration d'un accès <strong>Premium</strong> via l'App Store / RevenueCat désactive immédiatement tout chargement et tout affichage publicitaire. Pour plus d'informations : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
 
   <h2><span class="num">4.</span> Finalités et bases légales</h2>
   <ul>
-    <li>Permettre l'utilisation de l'application : exécution du contrat (art. 6.1.b RGPD) ;</li>
-    <li>Gérer les achats, les abonnements et la restauration des achats : exécution du contrat (art. 6.1.b RGPD) ;</li>
+    <li>Permettre l'utilisation de l'application et des modes de jeu, y compris la synchronisation d'une partie en ligne par code à 4 chiffres : exécution du contrat (art. 6.1.b RGPD) ;</li>
+    <li>Gérer les achats, les abonnements et la restauration des achats (y compris la suppression des publicités) : exécution du contrat (art. 6.1.b RGPD) ;</li>
+    <li>Afficher des publicités non personnalisées dans la version gratuite afin de financer l'application : intérêt légitime de l'éditeur (art. 6.1.f RGPD), étant précisé que l'utilisateur peut supprimer toute publicité en souscrivant à la version Premium ;</li>
     <li>Traiter les signalements et suggestions : intérêt légitime de l'éditeur à améliorer l'application (art. 6.1.f RGPD), sur envoi volontaire ;</li>
     <li>Respecter les obligations légales applicables : obligation légale (art. 6.1.c RGPD).</li>
   </ul>
 
   <h2><span class="num">5.</span> Destinataires des données</h2>
-  <p>Les données techniques transmises par les services tiers sont accessibles aux destinataires suivants :</p>
+  <p>Les données techniques strictement nécessaires aux fonctionnalités décrites ci-dessus sont traitées par les prestataires suivants :</p>
   <ul>
     <li>Apple Inc. (App Store, In-App Purchase) ;</li>
     <li>RevenueCat, Inc. (gestion des abonnements et des achats) ;</li>
-    <li>Discord Inc. (canal de signalement, à l'initiative de l'utilisateur).</li>
+    <li>Cloudflare, Inc. (relais temps réel éphémère du mode en ligne) ;</li>
+    <li>Google Ireland Limited / Google LLC (diffusion de publicités non personnalisées via Google AdMob, uniquement en version gratuite) ;</li>
+    <li>Discord Inc. (canal de signalement et suggestions, à l'initiative de l'utilisateur).</li>
   </ul>
-  <p>L'éditeur ne vend, ne loue ni ne partage les données à des tiers à des fins commerciales.</p>
+  <p>L'éditeur ne vend, ne loue ni ne partage les données personnelles des utilisateurs à des tiers à des fins de courtage ou de profilage commercial.</p>
 
   <h2><span class="num">6.</span> Transferts hors UE</h2>
-  <p>Certains prestataires (Apple, RevenueCat, Discord) sont susceptibles de transférer les données vers les États-Unis. Ces transferts sont encadrés par la décision d'adéquation de la Commission européenne du 10 juillet 2023 relative au Data Privacy Framework UE–États-Unis, lorsque le prestataire y est certifié, et/ou par les clauses contractuelles types adoptées par la Commission européenne.</p>
+  <p>Certains prestataires (Apple, RevenueCat, Cloudflare, Google, Discord) sont susceptibles de transférer ou traiter des données techniques aux États-Unis. Ces transferts sont encadrés par la décision d'adéquation de la Commission européenne du 10 juillet 2023 relative au Data Privacy Framework UE–États-Unis, lorsque le prestataire y est certifié, et/ou par les clauses contractuelles types adoptées par la Commission européenne.</p>
 
   <h2><span class="num">7.</span> Durées de conservation</h2>
   <ul>
     <li>Données stockées en local : jusqu'à la désinstallation de l'application ;</li>
+    <li>Données de session en mode en ligne (relais Cloudflare) : uniquement pendant la durée de la partie active (suppression automatique à la fermeture ou expiration de la salle) ;</li>
     <li>Données liées aux achats (RevenueCat) : le temps nécessaire à la gestion des droits d'accès et au respect des obligations comptables et légales ;</li>
+    <li>Données techniques publicitaires (Google AdMob, version gratuite) : selon les durées de conservation appliquées par Google pour la lutte contre la fraude et le reporting technique ;</li>
     <li>Messages reçus via Discord : maximum 12 mois ;</li>
     <li>Emails de support : 3 ans à compter du dernier contact.</li>
   </ul>
 
   <h2><span class="num">8.</span> Droits de l'utilisateur</h2>
   <p>Conformément au RGPD, l'utilisateur dispose des droits d'accès, de rectification, d'effacement, de limitation, de portabilité, d'opposition, du droit de retirer son consentement à tout moment, et du droit de définir des directives sur le sort de ses données après son décès.</p>
-  <p>Pour exercer ces droits : <strong>studiogagnant@gmail.com</strong>. Compte tenu de l'absence de base de données utilisateur, l'exercice de ces droits portera essentiellement sur les données détenues par les prestataires tiers (Apple, RevenueCat, Discord), auprès desquels l'utilisateur est invité à les exercer directement. Une réclamation peut être introduite auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
+  <p>Pour exercer ces droits : <strong>studiogagnant@gmail.com</strong>. Compte tenu de l'absence de compte ou de base de données nominative côté éditeur, l'exercice de ces droits portera principalement sur les données techniques détenues par les prestataires tiers (Apple, RevenueCat, Cloudflare, Google, Discord), auprès desquels l'utilisateur peut également exercer ses droits directement. Une réclamation peut être introduite auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
 
   <h2><span class="num">9.</span> Sécurité</h2>
-  <p>L'éditeur met en œuvre les mesures techniques et organisationnelles raisonnables pour protéger les données. Toutefois, aucun système n'étant infaillible, l'éditeur ne saurait garantir une sécurité absolue.</p>
+  <p>L'éditeur met en œuvre les mesures techniques et organisationnelles raisonnables pour protéger les données (notamment le chiffrement TLS/WSS des échanges réseau). Toutefois, aucun système n'étant infaillible, l'éditeur ne saurait garantir une sécurité absolue.</p>
 
-  <h2><span class="num">10.</span> Cookies et traceurs</h2>
-  <p>L'application n'utilise aucun cookie ni traceur publicitaire. Elle n'emploie pas l'identifiant publicitaire d'Apple (IDFA) et n'effectue aucun suivi à des fins publicitaires ou de mesure d'audience.</p>
+  <h2><span class="num">10.</span> Cookies, traceurs et identifiants publicitaires</h2>
+  <p>L'application n'utilise aucun cookie de navigation et ne sollicite ni n'emploie l'identifiant publicitaire d'Apple (IDFA / App Tracking Transparency) à des fins de suivi inter-applications ou de ciblage comportemental.</p>
+  <p>En version gratuite uniquement, le SDK Google AdMob est configuré pour demander exclusivement des publicités non personnalisées et peut s'appuyer sur le mécanisme <code>SKAdNetwork</code> d'Apple respectueux de la vie privée, uniquement pour la diffusion technique des annonces et la prévention de la fraude. Aucun SDK publicitaire n'est sollicité pour les utilisateurs Premium.</p>
 
   <h2><span class="num">11.</span> Mineurs</h2>
-  <p><strong>L'application est un jeu de culture générale grand public, accessible à partir de 13 ans.</strong> Elle est conçue selon un principe de minimisation des données : aucune donnée personnelle n'est collectée par l'éditeur, quel que soit l'âge de l'utilisateur, et aucun profilage ni suivi publicitaire n'est réalisé. Les mineurs sont invités à utiliser l'application avec l'accord de la personne exerçant l'autorité parentale, notamment pour tout achat intégré.</p>
+  <p><strong>L'application est un jeu de culture générale grand public, accessible à partir de 13 ans.</strong> Elle est conçue selon un principe de minimisation des données : aucune donnée nominative n'est collectée par l'éditeur, aucun profilage publicitaire ni suivi inter-applications (IDFA) n'est réalisé, et les annonces éventuellement affichées en version gratuite sont strictement non personnalisées. Les mineurs sont invités à utiliser l'application avec l'accord de la personne exerçant l'autorité parentale, notamment pour tout achat intégré.</p>
 
   <h2><span class="num">12.</span> Modifications</h2>
   <p>La présente Politique peut être mise à jour à tout moment. La date de dernière mise à jour figure en tête du document. Les modifications substantielles seront portées à la connaissance de l'utilisateur.</p>
